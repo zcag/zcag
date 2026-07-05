@@ -1,4 +1,4 @@
-Team Lead at [NGSS](https://ngss.io). Build in Go, Rust, and Java.
+Team Lead at [NGSS](https://ngss.io). Build in Go, Rust, and Java. Personal page at [cagdas.io](https://cagdas.io).
 
 Currently deep into AI infrastructure — autonomous agents, multi-agent orchestration, and LLM tooling built for daily use.
 
